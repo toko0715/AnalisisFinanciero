@@ -1,3 +1,11 @@
+//
+//  IngresoDataView.swift
+//  AnalisisFinanciero
+//
+//  Created by Jheremy Delgado on 19/05/26.
+//
+
+
 import SwiftUI
  
 struct IngresoDataView: View {
